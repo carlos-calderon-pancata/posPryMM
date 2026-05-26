@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "sigla": "INF-121",
+        "materia": "Programaci\u00f3n I",
+        "paralelo": "A",
+        "docente": "Juan Perez",
+        "horario": "08:00 - 10:00",
+        "cupo_maximo": 3,
+        "cupos_disponibles": 1
+    },
+    {
+        "id": 2,
+        "sigla": "INF-121",
+        "materia": "Programaci\u00f3n I",
+        "paralelo": "B",
+        "docente": "Maria Lopez",
+        "horario": "10:00 - 12:00",
+        "cupo_maximo": 2,
+        "cupos_disponibles": 0
+    },
+    {
+        "id": 3,
+        "sigla": "MAT-101",
+        "materia": "C\u00e1lculo I",
+        "paralelo": "A",
+        "docente": "Carlos Rojas",
+        "horario": "14:00 - 16:00",
+        "cupo_maximo": 2,
+        "cupos_disponibles": 1
+    }
+]

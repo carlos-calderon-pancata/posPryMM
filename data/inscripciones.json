@@ -1,0 +1,22 @@
+[
+    {
+        "id_inscripcion": "INS-6a150048bee5a",
+        "ru": "20230045",
+        "nombre": "Carlos Perez",
+        "id_materia": 1,
+        "sigla": "INF-121",
+        "materia": "Programaci\u00f3n I",
+        "paralelo": "A",
+        "fecha": "2026-05-25 22:07:04"
+    },
+    {
+        "id_inscripcion": "INS-6a15004a3c7d8",
+        "ru": "20230045",
+        "nombre": "Carlos Perez",
+        "id_materia": 3,
+        "sigla": "MAT-101",
+        "materia": "C\u00e1lculo I",
+        "paralelo": "A",
+        "fecha": "2026-05-25 22:07:06"
+    }
+]

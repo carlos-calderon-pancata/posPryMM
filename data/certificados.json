@@ -1,0 +1,26 @@
+[
+    {
+        "id_certificado": "CERT-6a14bb942e8fe",
+        "ru": "20230045",
+        "nombre": "Carlos Perez",
+        "tipo": "Certificado de Notas",
+        "estado": "Pendiente",
+        "fecha": "2026-05-25 23:13:56"
+    },
+    {
+        "id_certificado": "CERT-6a14ed8fb416a",
+        "ru": "20230045",
+        "nombre": "Carlos Perez",
+        "tipo": "Certificado de Estudios",
+        "estado": "Generado",
+        "fecha": "2026-05-26 02:47:11"
+    },
+    {
+        "id_certificado": "CERT-6a150068f1ec2",
+        "ru": "20230045",
+        "nombre": "Carlos Perez",
+        "tipo": "Certificado de Inscripci\u00f3n",
+        "estado": "Generado",
+        "fecha": "2026-05-26 04:07:36"
+    }
+]
